@@ -160,21 +160,24 @@ a:hover { text-decoration: underline; }
 .vc-status-closed { background: #fff4e5; color: #8a4b00; }
 
 /* Popup — modelled on PESO's "दैनिक ओपन वीसी शाम 5 बजे" */
-.vc-overlay { position: fixed; inset: 0; background: rgba(10,12,30,.55); display: grid; place-items: center; z-index: 1000; padding: 16px; animation: fade .25s ease; }
-.vc-popup { position: relative; width: min(640px, 100%); background: linear-gradient(135deg, var(--navy) 0%, #5b2a6e 55%, var(--red) 100%); color: #fff; border-radius: 14px; padding: 40px 32px 32px; border: 4px solid #fff; box-shadow: 0 0 0 2px var(--red), 0 30px 60px rgba(0,0,0,.4); text-align: center; animation: pop .3s ease; }
-.vc-popup h2 { color: #fff; font-size: clamp(26px, 4vw, 36px); text-shadow: 0 2px 6px rgba(0,0,0,.3); }
-.vc-popup-sub { font-size: 16px; color: #f1f1ff; }
-.vc-popup .vc-status { margin: 16px auto; max-width: 480px; }
-.vc-popup-actions { position: absolute; top: 10px; right: 10px; display: flex; gap: 6px; }
-.vc-popup-actions button { width: 34px; height: 34px; border-radius: 6px; border: 2px solid #fff; background: var(--navy); color: #fff; font-size: 20px; line-height: 1; cursor: pointer; }
-.vc-popup-actions button:hover { background: var(--red); }
-.vc-popup-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 20px; }
-.vc-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.15); padding: 4px 12px; border-radius: 99px; font-size: 13px; font-weight: 600; letter-spacing: .04em; margin-bottom: 12px; }
+.vc-overlay { position: fixed; inset: 0; background: rgba(15,17,40,.6); display: grid; place-items: center; z-index: 1000; padding: 16px; animation: fade .25s ease; }
+.vc-popup { position: relative; width: min(560px, 100%); background: #fff; color: var(--text); border-radius: 12px; padding: 0 0 28px; overflow: hidden; border-top: 5px solid var(--red); box-shadow: 0 24px 60px rgba(15,17,40,.35); text-align: center; animation: pop .3s ease; }
+.vc-popup-head { background: var(--navy); padding: 26px 56px 22px; }
+.vc-popup-head img { height: 34px; width: auto; background: #fff; border-radius: 6px; padding: 4px 8px; }
+.vc-popup-body { padding: 22px 32px 0; }
+.vc-popup h2 { color: #fff; font-size: clamp(24px, 3.6vw, 30px); margin: 14px 0 0; letter-spacing: -.01em; }
+.vc-popup-sub { font-size: 15px; color: #555; margin: 0; }
+.vc-popup .vc-status { margin: 16px auto 0; max-width: 460px; }
+.vc-popup-actions { position: absolute; top: 12px; right: 12px; display: flex; gap: 6px; }
+.vc-popup-actions button { width: 30px; height: 30px; border-radius: 6px; border: 1px solid rgba(255,255,255,.35); background: transparent; color: #fff; font-size: 18px; line-height: 1; cursor: pointer; transition: .15s; }
+.vc-popup-actions button:hover { background: rgba(255,255,255,.15); }
+.vc-popup-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 22px; padding: 0 32px; }
+.vc-badge { display: inline-flex; align-items: center; gap: 8px; color: #fff; background: rgba(216,60,60,.9); padding: 4px 12px; border-radius: 99px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin-top: 16px; }
 .vc-badge .live-dot { background: #fff; }
 .vc-pill { position: fixed; right: 20px; bottom: 20px; z-index: 900; display: inline-flex; align-items: center; gap: 10px; background: var(--red); color: #fff; border: 0; border-radius: 99px; padding: 12px 20px; font-family: var(--font-heading), sans-serif; font-weight: 600; font-size: 15px; box-shadow: 0 10px 24px rgba(216,60,60,.4); cursor: pointer; }
 .vc-pill .live-dot { background: #fff; }
-.btn-details { background: linear-gradient(180deg, #a020c8, #6a0f8e); color: #fff; font-size: 20px; padding: 14px 30px; box-shadow: 0 6px 0 #4a0a63, 0 10px 20px rgba(0,0,0,.3); }
-.btn-details:hover { filter: brightness(1.1); }
+.btn-details { background: var(--red); color: #fff; font-size: 16px; padding: 13px 28px; box-shadow: 0 6px 16px rgba(216,60,60,.3); }
+.btn-details:hover { background: var(--red-dark); }
 .vc-toast { position: fixed; right: 20px; bottom: 20px; z-index: 950; width: min(360px, calc(100vw - 32px)); display: flex; gap: 12px; align-items: flex-start; background: #fff; border-left: 5px solid var(--red); border-radius: 10px; padding: 14px 14px 14px 16px; box-shadow: 0 16px 40px rgba(0,0,0,.2); animation: slideIn .35s ease; }
 .vc-toast strong { color: var(--ink); font-family: var(--font-heading), sans-serif; }
 .vc-toast p { margin: 2px 0 6px; font-size: 14px; }

@@ -76,18 +76,24 @@ export default function OpenVcPopup() {
                 ×
               </button>
             </div>
-            <span className="vc-badge">
-              <span className={`live-dot ${live ? "is-live" : ""}`} />
-              {live ? "LIVE NOW" : "Every working day"}
-            </span>
-            <h2 id="vc-popup-title">Daily Open VC at 5:00 PM</h2>
-            <p className="vc-popup-sub">
-              To discuss issues related to samples, test reports, quotations &amp; enquiries submitted at any ELCA lab —
-              Navi Mumbai (Mahape), Pune &amp; Kolhapur.
-            </p>
-            <p className={`vc-status vc-status-${status?.state ?? "open"}`} suppressHydrationWarning>
-              {status?.message ?? "Submit your basic details before 5:00 PM on a working day to get a slot."}
-            </p>
+            <div className="vc-popup-head">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/elca-logo.png" alt="ELCA Labs" />
+              <h2 id="vc-popup-title">Daily Open VC at 5:00 PM</h2>
+              <span className="vc-badge">
+                <span className={`live-dot ${live ? "is-live" : ""}`} />
+                {live ? "Live now" : "Every working day"}
+              </span>
+            </div>
+            <div className="vc-popup-body">
+              <p className="vc-popup-sub">
+                To discuss issues related to samples, test reports, quotations &amp; enquiries submitted at any ELCA lab —
+                Navi Mumbai (Mahape), Pune &amp; Kolhapur.
+              </p>
+              <p className={`vc-status vc-status-${status?.state ?? "open"}`} suppressHydrationWarning>
+                {status?.message ?? "Submit your basic details before 5:00 PM on a working day to get a slot."}
+              </p>
+            </div>
             <div className="vc-popup-cta">
               <Link href="/open-vc" className="btn btn-details">
                 Click here for details
