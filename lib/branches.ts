@@ -36,6 +36,7 @@ export const VC_END = { hour: 18, minute: 0 }; // 6:00 PM IST
 /** 0 = Sunday … 6 = Saturday */
 export const WORKING_DAYS = [1, 2, 3, 4, 5, 6];
 export const VC_EFFECTIVE_FROM = "05-Dec-2026";
+/** Webex Free plan limits each meeting to 40 minutes. Upgrade to keep the full 5:00-6:00 PM slot. */
 
 export const branches: Branch[] = [
   {
@@ -49,11 +50,11 @@ export const branches: Branch[] = [
     email: "info@elcalabs.com",
     phones: ["022 685 11 222"],
     vcTime: "05:00 PM",
-    webexUrl: "",
-    meetingNumber: "",
-    password: "",
-    videoDial: "",
-    phoneDial: "",
+    webexUrl: "https://meet1754432589217-7650.webex.com/meet1754432589217-7650/j.php?MTID=m311500d71672829b0898ceb9da705caa",
+    meetingNumber: "2640 576 8902",
+    password: "H2hkvYbRp28",
+    videoDial: "26405768902@meet1754432589217-7650.webex.com (or dial 210.4.202.4 and enter the meeting number; video-system password 42458927)",
+    phoneDial: "Use VoIP only (join from the Webex app or browser)",
     agenda:
       "To discuss the issues related to samples, test reports, quotations and enquiries submitted at the ELCA Navi Mumbai (Mahape) lab.",
   },
@@ -68,11 +69,11 @@ export const branches: Branch[] = [
     email: "qc@elcalabs.com",
     phones: ["+91 20 6819 1111"],
     vcTime: "05:00 PM",
-    webexUrl: "",
-    meetingNumber: "",
-    password: "",
-    videoDial: "",
-    phoneDial: "",
+    webexUrl: "https://meet1754432589217-7650.webex.com/meet1754432589217-7650/j.php?MTID=m277414bbfacbec8939d9850b9417174d",
+    meetingNumber: "2643 279 4820",
+    password: "PFeJYcGk243",
+    videoDial: "26432794820@meet1754432589217-7650.webex.com (or dial 210.4.202.4 and enter the meeting number; video-system password 73359245)",
+    phoneDial: "Use VoIP only (join from the Webex app or browser)",
     agenda:
       "To discuss the issues related to samples, test reports, quotations and enquiries submitted at the ELCA Pune (Bhosari) lab.",
   },
@@ -86,11 +87,11 @@ export const branches: Branch[] = [
     email: "kolhapur@elcalabs.com",
     phones: ["+91 98220 56975", "+91 99229 60352"],
     vcTime: "05:00 PM",
-    webexUrl: "",
-    meetingNumber: "",
-    password: "",
-    videoDial: "",
-    phoneDial: "",
+    webexUrl: "https://meet1754432589217-7650.webex.com/meet1754432589217-7650/j.php?MTID=mb5b07daa4d1674557ad8e149ab04a61b",
+    meetingNumber: "2641 952 5567",
+    password: "i7Pcp4j5PR6",
+    videoDial: "26419525567@meet1754432589217-7650.webex.com (or dial 210.4.202.4 and enter the meeting number; video-system password 47727455)",
+    phoneDial: "Use VoIP only (join from the Webex app or browser)",
     agenda:
       "To discuss the issues related to samples, test reports, quotations and enquiries submitted at the ELCA Kolhapur unit.",
   },
