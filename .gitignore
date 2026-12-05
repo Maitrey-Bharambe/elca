@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+.env*.local
+data/
+next-env.d.ts
+.claude/
+*.tsbuildinfo
