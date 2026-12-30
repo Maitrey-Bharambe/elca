@@ -95,7 +95,7 @@ export default function Home() {
                 <h3>{b.name}</h3>
                 <p className="muted">{b.covers.join(", ")}</p>
                 <p className="branch-time">⏰ Every working day · {b.vcTime}</p>
-                <Link href={`/open-vc/register?branch=${b.id}`} className="btn btn-primary btn-sm">
+                <Link href="/open-vc/register" className="btn btn-primary btn-sm">
                   Fill basic details
                 </Link>
               </div>

@@ -188,32 +188,6 @@ a:hover { text-decoration: underline; }
 @keyframes fade { from { opacity: 0; } }
 @keyframes pop { from { transform: scale(.92); opacity: 0; } }
 
-/* Form */
-.vc-form { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; display: grid; gap: 20px; }
-.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.form-grid .full { grid-column: 1 / -1; }
-.vc-form label { display: grid; gap: 6px; font-weight: 600; color: var(--ink); font-size: 14px; }
-.vc-form input, .vc-form select, .vc-form textarea, .queue-filters input, .queue-filters select { font: inherit; font-weight: 400; padding: 11px 12px; border: 1px solid #d5d5d5; border-radius: 6px; width: 100%; background: #fff; color: var(--ink); }
-.vc-form input:focus, .vc-form select:focus, .vc-form textarea:focus { outline: 2px solid var(--red); border-color: transparent; }
-.form-error { color: #b00020; font-weight: 600; margin: 0; }
-@media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
-
-.success-box { text-align: center; border: 2px solid var(--green); border-radius: var(--radius); padding: 32px 20px; background: #f4fbf6; }
-.success-box h2 { color: var(--green); }
-.token { display: inline-block; font-family: ui-monospace, monospace; font-size: clamp(22px, 5vw, 32px); font-weight: 700; color: var(--navy); background: #fff; border: 2px dashed var(--navy); padding: 10px 24px; border-radius: 8px; margin: 8px 0 12px; }
-.join-box { margin-top: 24px; padding-top: 20px; border-top: 1px solid #cfe9d6; }
-
-/* Admin queue */
-.queue-filters { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
-.queue-filters select, .queue-filters input { width: auto; }
-.vc-table.queue td:first-child { width: 40px; }
-.vc-table.queue .issue { max-width: 320px; font-size: 14px; }
-.st-admitted { background: #eef6ff; }
-.st-resolved { background: #f1f1f1; color: #999; }
-.status-form { display: flex; flex-direction: column; gap: 4px; }
-.status-form button { font-size: 12px; padding: 4px 8px; border: 1px solid #ccc; background: #fff; border-radius: 4px; cursor: pointer; text-transform: capitalize; }
-.status-form button.on { background: var(--red); color: #fff; border-color: var(--red); }
-
 /* Footer */
 .site-footer { background: #0f1030; color: #b9bbd6; padding: 56px 0 0; font-size: 14px; }
 .site-footer h4 { color: #fff; font-size: 17px; }

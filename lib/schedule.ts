@@ -59,16 +59,3 @@ export function getVcStatus(date = new Date()): VcStatus {
     message: `Today's Open VC is over. Next session: ${DAY_NAMES[next]} at 5:00 PM IST. You may register now for the next session.`,
   };
 }
-
-export function formatIST(iso: string) {
-  return new Intl.DateTimeFormat("en-IN", {
-    timeZone: "Asia/Kolkata",
-    day: "2-digit",
-    month: "short",
-    year: "numeric",
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-    hour12: true,
-  }).format(new Date(iso));
-}

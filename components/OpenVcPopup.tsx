@@ -7,7 +7,7 @@ import { getVcStatus, type VcStatus } from "@/lib/schedule";
 
 type Mode = "popup" | "minimized" | "hidden";
 
-const isVcPage = (p: string) => p.startsWith("/open-vc") || p.startsWith("/admin");
+const isVcPage = (p: string) => p.startsWith("/open-vc");
 
 /**
  * PESO-style "Daily Open VC at 5 PM" popup.

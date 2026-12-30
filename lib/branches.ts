@@ -10,6 +10,15 @@
  *  "Link will be published shortly" instead of a Join button.
  */
 
+/**
+ * Microsoft Forms link for "Fill Basic Details" (one form for all labs, reused every day).
+ * In Forms: Collect responses → "Anyone can respond" → Copy link, then paste it here.
+ * Responses are collected in the form's Excel workbook, not on this website.
+ * Leave empty ("") and the site shows "The form link will be published shortly".
+ */
+export const MS_FORM_URL: string =
+  "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=EjsAv05760yPMrUwQnZ6nwzkcKxbjZ1Cht20NPS0dRJURE9NQUJER1dYSVNZQ1ZaQkJDT0NLQzNCSy4u";
+
 export type BranchId = "mahape" | "pune" | "kolhapur";
 
 export interface Branch {

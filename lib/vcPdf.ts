@@ -361,9 +361,9 @@ export async function buildOpenVcPdf(origin: string) {
     "Keep your sample / test report / quotation number ready before joining.",
     "Join with the same name you entered in the Basic Details form.",
     "Use Google Chrome / Microsoft Edge or the Webex app; check your mic and camera in advance.",
-    "Stay in the lobby - the host will admit you as per your queue token.",
+    "Stay in the lobby - the host will admit you in order of form submission time.",
     "Please keep each discussion brief (about 5 minutes) so that every stakeholder gets a turn.",
-    "For issues not resolved in the VC, write to the lab e-mail mentioned above with your token number.",
+    "For issues not resolved in the VC, write to the lab e-mail mentioned above with your sample / report number.",
   ];
   const tipH = 34 + tips.reduce((s, t) => s + wrap(t, F, 9, CW - 60).length * 12.5 + 4, 0);
   ensure(tipH + 40);
