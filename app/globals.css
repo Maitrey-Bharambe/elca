@@ -124,6 +124,7 @@ a:hover { text-decoration: underline; }
 .doc-table td { border: 1px solid var(--border); padding: 16px; color: #444; }
 .doc-table td:nth-child(2) { white-space: nowrap; }
 .pdf-link { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 500; white-space: nowrap; }
+@media (max-width: 640px) { .doc-table { font-size: 14px; } .doc-table th, .doc-table td { padding: 12px 8px; } .pdf-link { white-space: normal; } .pdf-link > :first-child { flex-shrink: 0; } }
 .doc-date { display: inline-block; margin-top: 28px; padding-bottom: 4px; border-bottom: 3px solid var(--red); color: #555; }
 .doc-help { margin-top: 28px; font-size: 14px; color: #888; }
 

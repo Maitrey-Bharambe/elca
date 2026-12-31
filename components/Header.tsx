@@ -39,7 +39,7 @@ export default function Header() {
           </Link>
           <a href="https://elcalabs.com/contact-us/">Contact Us</a>
         </nav>
-        <a className="btn btn-primary nav-cta" href="https://wa.me/7738388767" target="_blank" rel="noreferrer">
+        <a className="btn btn-primary nav-cta" href="https://wa.me/917738388767" target="_blank" rel="noreferrer">
           +91 77383 88767
         </a>
       </div>
